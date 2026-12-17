@@ -1,48 +1,28 @@
-🚨 **Reminder:** This template is not meant to be submitted as part of the pull request body.  
-Please use it as a guide, and replace or remove it before creating your PR.
+<!--# 🚨 Read Before Submissions
 
-Thanks again for your work! 💪
+⚠️ Before posting a request for a proofread in the #Avenirs_PR channel, please wait until the tests have been completed.
+⚠️ Before requesting a review again, please address all the comments.
 
+-->
 
-# Read Before Submissions
+## 📝 Brief description of changes applied
+<!-- Describe the changes introduced by this pull request. Also indicate any breakchanges or limitation -->
+<!-- https://gitmoji.dev/ -->
 
-Thank you for your contributions to CoFolio.
+## 🎬 Demos
+<!-- Add screenshots or recordings demonstrating the changes. -->
 
-When you publish the pull request, please check off relevant items below in the description of your pull request.
+### 💻 Desktop
+<!-- Screenshots or recordings -->
 
----
+### 📱 Mobile (320px)
+<!-- Screenshots or recordings -->
 
-## 📝 Pull Request Description
-
-### Brief description of changes applied
-<!-- Describe the changes introduced by this pull request. -->
-
----
-
-### Reference to an Issue, Feature, Task, User Story or another PR
+## 🧩 Reference to an issue
 <!-- Mention related issue numbers or links (e.g. Closes #123, Implements #456). -->
 <!-- Closes https://github.com/avenirs-esr/AVENIRS-Project/issues/### -->
 
----
-
-### Documentation
-<!-- Detail any updates made to documentation, configuration steps, or technical specs. -->
-
----
-
-### Target Branch
-<!-- Which branch is this PR targeting (e.g. `main`, `develop`)? -->
-
----
-
-### Additional Notes
-<!-- Include any relevant context, technical details, or reasons behind certain decisions. -->
-
----
-
-### Known Limitations or Side Effects
-<!-- List any limitations, known bugs, or side effects this PR may introduce. -->
-
+<!--
 ---
 
 ## ✅ Checklist
@@ -57,10 +37,9 @@ Please make sure you have addressed the following before submitting:
 - [ ] Code style and formatting rules respected (linting, conventions, etc.)
 - [ ] Semantic Versioning respected
 - [ ] Add to `CHANGELOG.md` file all properties and database change and detaiils for the update process
+-->
 
----
-
-# Remember
+<!-- # Remember
 
 **DO NOT** keep this template as is when you submit. Please remove or adjust the description when you submit your pull request.
 
@@ -69,3 +48,4 @@ Please do not submit a pull request to ask questions.
 Do not submit pull requests without tests that verify or reproduce your intended use case. The pull request will
 most likely be automatically closed immediately, unless the change is extremely trivial. 
 
+-->
